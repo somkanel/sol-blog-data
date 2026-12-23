@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "complete": true,
-  "generated_at": "2026-12-23T12:27:33.435463+00:00",
+  "generated_at": "2026-12-23T21:59:34.956914+00:00",
   "scope": {
     "period": "all-time",
     "tags": [
@@ -19,16 +19,16 @@
     "description": "汉字每字计1，其他语言单词及连续数字各计1；包含正文小标题、列表、表格、引用和行内代码；不含文章标题、日期、标签、导航、图片说明属性、代码块、标点和空白。"
   },
   "totals": {
-    "posts": 749,
-    "words": 835987,
-    "active_days": 742,
+    "posts": 750,
+    "words": 837343,
+    "active_days": 743,
     "first_date": "2019-05-14",
-    "last_date": "2026-12-21"
+    "last_date": "2026-12-23"
   },
   "by_tag": {
     "daily": {
-      "posts": 736,
-      "words": 803932
+      "posts": 737,
+      "words": 805288
     },
     "article": {
       "posts": 13,
@@ -3003,6 +3003,10 @@
     "2026-12-21": {
       "posts": 1,
       "words": 1283
+    },
+    "2026-12-23": {
+      "posts": 1,
+      "words": 1356
     }
   },
   "posts": [
@@ -4225,7 +4229,7 @@
       ],
       "words": 1463,
       "body_sha256": "c9822a8368e8e7a8ccad5c7690b9dac73620e080ababbb0c9cec70902b847b4c",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250311/",
@@ -4236,7 +4240,7 @@
       ],
       "words": 831,
       "body_sha256": "d1676faf6732b71eef77c5e38a5ed90b3ee2c0cd34834ef2fef7508ade0a0921",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250312/",
@@ -4247,7 +4251,7 @@
       ],
       "words": 733,
       "body_sha256": "f568ea84426c282530114015fa70c9dbda1f2757ee046aac2b0fe29a48354ff2",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250313/",
@@ -4258,7 +4262,7 @@
       ],
       "words": 152,
       "body_sha256": "55a99db85b836c2fee507a25e3e77855045b74625562d679f7fcd8428d416dd0",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250314/",
@@ -4269,7 +4273,7 @@
       ],
       "words": 978,
       "body_sha256": "8f423db874fea8dfd3cd56cac04d0a20828493c6801b39e17f674f985dc75594",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250315/",
@@ -4280,7 +4284,7 @@
       ],
       "words": 1054,
       "body_sha256": "adf8a8c6929901c87ed3c37039ad2ef334445b10782df938fa400c780ab3ea79",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250316/",
@@ -4291,7 +4295,7 @@
       ],
       "words": 306,
       "body_sha256": "4e76301e7c36c0e046839cf0583571e129b171fb41d1a5ab0649ba08010cbbd8",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250317/",
@@ -4302,7 +4306,7 @@
       ],
       "words": 299,
       "body_sha256": "d333e48e72bd68b16a226bc62b68a78d1e2ba6f82397419e064ed5b5a55d6318",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250318/",
@@ -4313,7 +4317,7 @@
       ],
       "words": 1069,
       "body_sha256": "ff298f68f805df8d9baf7e8c320bcf0d10dd1141f616a46f95ff7b15cd15b255",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250319/",
@@ -4324,7 +4328,7 @@
       ],
       "words": 232,
       "body_sha256": "7d8c3d03125074aa52f827f8b0f5bfad9226601fc749cba270ca72df56144ce0",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250320/",
@@ -4335,7 +4339,7 @@
       ],
       "words": 660,
       "body_sha256": "35e772d1384a40ce9ef015481509a77032aaeb696f6860e54f345f231fd45314",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250321/",
@@ -4346,7 +4350,7 @@
       ],
       "words": 1497,
       "body_sha256": "c0d56726ffbd92342757f95196153bfbdcde7ff26ae8db3cd6413ce2944f177e",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250322/",
@@ -4357,7 +4361,7 @@
       ],
       "words": 1454,
       "body_sha256": "15735bec9aaf3acda2ad91cb4e99197b164af6e705dc20472c085e7e2f433fa4",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250323/",
@@ -4368,7 +4372,7 @@
       ],
       "words": 1004,
       "body_sha256": "c07bf94db48c3cfbcbca8fb55ae11221421d0736b9b8a37da246fb010763a34f",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250324/",
@@ -4379,7 +4383,7 @@
       ],
       "words": 1233,
       "body_sha256": "9d8ef7fece23847a9b94471424195099a4018e8f2db64d14f8877127ac2e4b24",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250325/",
@@ -4390,7 +4394,7 @@
       ],
       "words": 321,
       "body_sha256": "db883ed24cdb0d0b05a56dafce0cbc4f3e0454c103d6548f13cde6473e8105ef",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250326/",
@@ -4401,7 +4405,7 @@
       ],
       "words": 781,
       "body_sha256": "166b51b66ce7e7a5afb0348b570590b58c5c92435ac914e53b53ea74ecee1ad0",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250327/",
@@ -4412,7 +4416,7 @@
       ],
       "words": 708,
       "body_sha256": "b45ff32d291e5ac686eca554079b774c5d2cfdafc6c375f75569bcca989ddb62",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250328/",
@@ -4423,7 +4427,7 @@
       ],
       "words": 1302,
       "body_sha256": "c63fefece6623b51585d81e9460edec190ed606a0edf61c045c6374dc342c855",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250329/",
@@ -4434,7 +4438,7 @@
       ],
       "words": 690,
       "body_sha256": "f52bb5c47d6e6c626959dca3c8b9c4f6e92f4200dfe5225ea93335af604d9e4b",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250330/",
@@ -4445,7 +4449,7 @@
       ],
       "words": 344,
       "body_sha256": "e3cc48e2d0b65d23e4153d0f7bf0cc06c5f951d2ca5f129142367f00ab780a9c",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250331/",
@@ -4456,7 +4460,7 @@
       ],
       "words": 569,
       "body_sha256": "ad450694d92a0f4d71c16ccb419bf6f7e292910e2cd694a3edcb7df627b1e66f",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250401/",
@@ -4467,7 +4471,7 @@
       ],
       "words": 728,
       "body_sha256": "59d3fa3c22d48b38571b1a36ddcf90382aa9ce3c4484fbf096768bfb41c6b571",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250402/",
@@ -4478,7 +4482,7 @@
       ],
       "words": 843,
       "body_sha256": "320a133f56ae1248ecb3557b4993aff21f3b1f4ded958a1986128f2aabd00b68",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250403/",
@@ -4489,7 +4493,7 @@
       ],
       "words": 832,
       "body_sha256": "d5f2f25de3a6161e7663e7c3a79c8c74930a3043a22df2f9a3dd6eabc4cfd69f",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250404/",
@@ -4500,7 +4504,7 @@
       ],
       "words": 544,
       "body_sha256": "db0949f04cdd7faa4d511afaa75c60dfda9e69ff2a8ffa42e22f7481dc37ce01",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250405/",
@@ -4511,7 +4515,7 @@
       ],
       "words": 893,
       "body_sha256": "9fafeec1ea1fb05eb73d4fffa97a0a12fd1a82d24073e18439d5a98b51f138c1",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250406/",
@@ -4522,7 +4526,7 @@
       ],
       "words": 992,
       "body_sha256": "2b9b5e3a2193b6a6ac185a8b24747be77682246aefbf13ca6562c6a83f9f7cb3",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250407/",
@@ -4533,7 +4537,7 @@
       ],
       "words": 1282,
       "body_sha256": "c18c4c18ac66217a597c8f3a65ec01f0eca8aa46bcad643e21bb63d864cbd13f",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20250408/",
@@ -4544,7 +4548,7 @@
       ],
       "words": 1200,
       "body_sha256": "8aab94e4602588ac058891c76048fc599ba61ed84d41cacd2a0095c9fa0c7ff3",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/gb7718gb28050-2025/",
@@ -10253,7 +10257,7 @@
       ],
       "words": 1413,
       "body_sha256": "c3464bb8fba53d4b181d02a1d6c1e023b26b2c638256639454c0aa3ee846918f",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20260918/",
@@ -10264,7 +10268,7 @@
       ],
       "words": 1637,
       "body_sha256": "43383d0ee15173df71592b32368e930c10b9135427d0113639e1f493f682b04c",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20260919/",
@@ -10275,7 +10279,7 @@
       ],
       "words": 491,
       "body_sha256": "0eb16602cb31f32f1b17cd5d8763720568fbef3d2e62f12d5a5a93e760a1a853",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20260920/",
@@ -10286,7 +10290,7 @@
       ],
       "words": 1538,
       "body_sha256": "caf4373c8bbdd9f5f0f93a7bc9ff8bfe8c38e05b85482cf5117a9bd4c839dbd5",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20260921/",
@@ -10297,7 +10301,7 @@
       ],
       "words": 1547,
       "body_sha256": "b65ca7d5cee627273ed24f2012e62d5dc6bdcc893e775b61f6def3358ab8e22e",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20260923/",
@@ -10308,7 +10312,7 @@
       ],
       "words": 1466,
       "body_sha256": "e2380e14c85b3bcf6f951706f0a049c435289e4dabed7de14c438a536db68c7a",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/202609/",
@@ -10330,7 +10334,7 @@
       ],
       "words": 1151,
       "body_sha256": "d651467cff8f45f61ab26cc1a854bc68d07808ee8b3f309d70ab188c50007b6b",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20260926/",
@@ -10341,7 +10345,7 @@
       ],
       "words": 1391,
       "body_sha256": "e00958643f26c98a569efc53b6cd3dc7e0321537069a8add6569786e61665254",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20260927/",
@@ -10352,7 +10356,7 @@
       ],
       "words": 1540,
       "body_sha256": "d04400eec98cb00bf8215b5d41e2823e7cf5eab7fc5096455bb7015099bcd430",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20260929/",
@@ -10363,7 +10367,7 @@
       ],
       "words": 1318,
       "body_sha256": "8e8d65e361b217518ff4b7baf19ca55c4ad1a5b96e1d3a5997b441ec5f203d6b",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20260930/",
@@ -10374,7 +10378,7 @@
       ],
       "words": 1254,
       "body_sha256": "24e1ba334f1f17b925ed9fb6c5a1a1f758172ceab34ca6e95542bfe2bc178cd3",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261001/",
@@ -10385,7 +10389,7 @@
       ],
       "words": 1070,
       "body_sha256": "8f89206a5c5b6f7c02a96ae0abb39bb9a019768aec9c6918fa9066bbcfb0da16",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261002/",
@@ -10396,7 +10400,7 @@
       ],
       "words": 1229,
       "body_sha256": "aaf963ed520ad4bf6a88efbf937557222e596d7cfe388769ced17e71cca6371d",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261003/",
@@ -10407,7 +10411,7 @@
       ],
       "words": 1481,
       "body_sha256": "7c6a04e6ff105f64f9f0411725281b3d50d4d4301a7a5dd8c8988d5db4c48cf9",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261004/",
@@ -10418,7 +10422,7 @@
       ],
       "words": 1314,
       "body_sha256": "c2672755a30e6e938ef65e9e34670cfa553e07291bbecb9bbb289fea0de4367a",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261005/",
@@ -10429,7 +10433,7 @@
       ],
       "words": 1243,
       "body_sha256": "b1fbdd9117a340f729ca17fef2c050858c6e751384fdb84d7a73203722a32030",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261006/",
@@ -10440,7 +10444,7 @@
       ],
       "words": 1351,
       "body_sha256": "2bfd8a2aafba089744cdfa9d7da1ed112ecdca3510d24e2c84d6baa7adbcb7fd",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261008/",
@@ -10451,7 +10455,7 @@
       ],
       "words": 1117,
       "body_sha256": "c453057f3b442ded5766eabd977bcb2f86e47141d157c936252242bd17981f76",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261009/",
@@ -10462,7 +10466,7 @@
       ],
       "words": 1048,
       "body_sha256": "70637a47ea1c8a13c2006ca00fd849e5e11ca84762ce3883eafa85960e1b24c1",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261010/",
@@ -10473,7 +10477,7 @@
       ],
       "words": 1352,
       "body_sha256": "9ab12defbb05fde86b4c0d051420258f30323bf4208a29dbb3dccbbf5348fc51",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261011/",
@@ -10484,7 +10488,7 @@
       ],
       "words": 867,
       "body_sha256": "5a980880b392e258b1dfe65c63b8fd52abd2dea5b15e8baf44329468dc50ca49",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261012/",
@@ -10495,7 +10499,7 @@
       ],
       "words": 1307,
       "body_sha256": "b7e6ff4c8b3a0ea32125116a2fbbd4697e6f01386dba5c0df39db181575c7286",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261014/",
@@ -10506,7 +10510,7 @@
       ],
       "words": 1138,
       "body_sha256": "b0bc0ba5ff5d116643408ff763df06fd25c806d9654eb577b1d187e336c62207",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261015/",
@@ -10517,7 +10521,7 @@
       ],
       "words": 1732,
       "body_sha256": "eb298505014a928b5830046ff6aee5219cafb6a03f082e22df95b5ebb8be7084",
-      "checked_at": "2026-12-17T21:18:41.493116+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261016/",
@@ -10583,7 +10587,7 @@
       ],
       "words": 1836,
       "body_sha256": "c69db3774b8786b1746a1edd668cb92f5db66bd1adc84d3b4df6875416e89ee1",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261023/",
@@ -10649,7 +10653,7 @@
       ],
       "words": 1549,
       "body_sha256": "ef071da9d3e37a39e1512aac0414a4f988607284dcd486df15c0c32340a8e78e",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261029/",
@@ -10715,7 +10719,7 @@
       ],
       "words": 1551,
       "body_sha256": "dbfdc81a43ea1220199821c63b1abc0552cb070e84e901f45c542be31a3c4e86",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261104/",
@@ -10847,7 +10851,7 @@
       ],
       "words": 158,
       "body_sha256": "34f04b654e3259f026e0ae6f2c849b3e68c9a68680d1019ac5b8c8c89be1c5ef",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/bearblog-api-open-source-skill/",
@@ -10913,7 +10917,7 @@
       ],
       "words": 527,
       "body_sha256": "c13ea3f489fda75038bce38251689ae368196164ba804f44b0f53a94fd964a34",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261122/",
@@ -11001,7 +11005,7 @@
       ],
       "words": 258,
       "body_sha256": "fd1f93e9085eaed9ca6324ed5e006d85e3e9e2b8edb4c30737792c656003d803",
-      "checked_at": "2026-12-17T11:46:00.936264+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261130/",
@@ -11188,7 +11192,7 @@
       ],
       "words": 1376,
       "body_sha256": "142461a0d7fb3622d16305ec087cb354c6010e679710fbcd31d6bba8a8c81a89",
-      "checked_at": "2026-12-23T12:27:10.329036+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261217/",
@@ -11199,7 +11203,7 @@
       ],
       "words": 1415,
       "body_sha256": "8c9b77e90835c15d98f78c58892317524ffa29bc0cb5e6a5d7c06a15a11958c1",
-      "checked_at": "2026-12-23T12:27:10.329036+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/202612/",
@@ -11210,7 +11214,7 @@
       ],
       "words": 1333,
       "body_sha256": "65a33aea9f9266824262b667692e5ab2425690c145254062f9dc972cbe4c05cf",
-      "checked_at": "2026-12-23T12:27:10.329036+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261219/",
@@ -11221,7 +11225,7 @@
       ],
       "words": 499,
       "body_sha256": "4385b042beb28a976a9109eebca8010d57a75f17e6df10f9fdb9489635b9baa8",
-      "checked_at": "2026-12-23T12:27:10.329036+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261220/",
@@ -11232,7 +11236,7 @@
       ],
       "words": 1333,
       "body_sha256": "1a093a0430f65a8800712f78d72bb7605d5b64af568c22f49378a5ad21e5f03c",
-      "checked_at": "2026-12-23T12:27:10.329036+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     },
     {
       "url": "https://blog.solazy.me/20261221/",
@@ -11243,14 +11247,25 @@
       ],
       "words": 1283,
       "body_sha256": "d72349c5e5bed445770027d48c50c0661f638e528626e5e2405abe650636b463",
-      "checked_at": "2026-12-23T12:27:10.329036+00:00"
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
+    },
+    {
+      "url": "https://blog.solazy.me/20261223/",
+      "title": "救场的代价",
+      "date": "2026-12-23",
+      "tags": [
+        "daily"
+      ],
+      "words": 1356,
+      "body_sha256": "d3c7b57970cd3799f8a2db457962626ebe818e83f30564b2fd271832d3f9b954",
+      "checked_at": "2026-12-23T21:59:11.493070+00:00"
     }
   ],
   "refresh": {
     "mode": "incremental",
-    "fetched_posts": 66,
+    "fetched_posts": 67,
     "reused_posts": 683,
-    "oldest_checked_at": "2026-12-17T11:46:00.936264+00:00",
-    "body_scan_seconds": 23.11
+    "oldest_checked_at": "2026-12-17T21:18:41.493116+00:00",
+    "body_scan_seconds": 23.46
   }
 }
